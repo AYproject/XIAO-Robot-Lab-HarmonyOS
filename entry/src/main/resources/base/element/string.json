@@ -1,0 +1,5 @@
+{ "string": [
+  { "name": "bluetooth_reason", "value": "通过蓝牙连接 XIAO 小车并接收动作回执" },
+  { "name": "mic_reason", "value": "用于语音通话与指令识别" },
+  { "name": "camera_reason", "value": "用于端侧眼神追随和按需看图理解" }
+] }

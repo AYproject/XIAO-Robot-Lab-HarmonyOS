@@ -1,0 +1,34 @@
+# HarmonyOS / DevEco Studio / hvigor
+.hvigor/
+oh_modules/
+**/oh_modules/
+build/
+**/build/
+local.properties
+*.hap
+*.hsp
+*.har
+*.app
+
+# Signing / Certificates / Secrets
+.sign/
+*.p12
+*.p7b
+*.cer
+*.csr
+*.jks
+*.keystore
+signing.properties
+.env
+
+# Firmware local config
+firmware/robot_firmware/sdkconfig
+firmware/robot_firmware/sdkconfig.old
+
+# IDE / OS
+.idea/
+.deveco/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
